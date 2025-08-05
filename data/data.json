@@ -1,0 +1,219 @@
+{
+  "questions": [
+    {
+      "id": 1,
+      "question": "What is React?",
+      "options": [
+        "A JavaScript library for building user interfaces",
+        "A database management system",
+        "A CSS framework",
+        "A server-side framework"
+      ],
+      "correctOption": 3,
+      "points": 5
+    },
+    {
+      "id": 2,
+      "question": "Which method is used to create components in React?",
+      "options": [
+        "React.createElement()",
+        "React.createComponent()",
+        "React.component()",
+        "React.makeComponent()"
+      ],
+      "correctOption": 0,
+      "points": 10
+    },
+    {
+      "id": 3,
+      "question": "What is JSX?",
+      "options": [
+        "A JavaScript extension",
+        "A new programming language",
+        "A syntax extension for JavaScript",
+        "A CSS preprocessor"
+      ],
+      "correctOption": 2,
+      "points": 10
+    },
+    {
+      "id": 4,
+      "question": "Which hook is used to manage state in functional components?",
+      "options": ["useEffect", "useState", "useContext", "useReducer"],
+      "correctOption": 1,
+      "points": 15
+    },
+    {
+      "id": 5,
+      "question": "What is the virtual DOM?",
+      "options": [
+        "A copy of the real DOM kept in memory",
+        "A new type of DOM",
+        "A JavaScript object",
+        "A CSS concept"
+      ],
+      "correctOption": 0,
+      "points": 15
+    },
+    {
+      "id": 6,
+      "question": "Which lifecycle method is called after component mounts?",
+      "options": [
+        "component Will Mount",
+        "component Did Mount",
+        "component Will Update",
+        "component Did Update"
+      ],
+      "correctOption": 1,
+      "points": 10
+    },
+    {
+      "id": 7,
+      "question": "What is props in React?",
+      "options": [
+        "Component methods",
+        "State variables",
+        "Event handlers",
+        "Properties passed to components"
+      ],
+      "correctOption": 3,
+      "points": 10
+    },
+    {
+      "id": 8,
+      "question": "How do you pass data from parent to child component?",
+      "options": ["Using state", "Using props", "Using context", "Using refs"],
+      "correctOption": 1,
+      "points": 10
+    },
+    {
+      "id": 9,
+      "question": "What is the purpose of useEffect hook?",
+      "options": [
+        "To manage state",
+        "To create refs",
+        "To handle side effects",
+        "To optimize performance"
+      ],
+      "correctOption": 2,
+      "points": 15
+    },
+    {
+      "id": 10,
+      "question": "Which of the following is NOT a React hook?",
+      "options": ["useState", "useEffect", "useComponent", "useContext"],
+      "correctOption": 2,
+      "points": 10
+    },
+    {
+      "id": 11,
+      "question": "What does React.Fragment do?",
+      "options": [
+        "Groups elements without adding extra DOM nodes",
+        "Creates a new component",
+        "Handles errors",
+        "Manages state"
+      ],
+      "correctOption": 0,
+      "points": 10
+    },
+    {
+      "id": 12,
+      "question": "How do you handle events in React?",
+      "options": [
+        "Using addEventListener",
+        "Using jQuery",
+        "Using vanilla JavaScript",
+        "Using SyntheticEvents"
+      ],
+      "correctOption": 3,
+      "points": 10
+    },
+    {
+      "id": 13,
+      "question": "What is the default port for React development server?",
+      "options": ["3000", "8080", "5000", "4200"],
+      "correctOption": 0,
+      "points": 5
+    },
+    {
+      "id": 14,
+      "question": "Which command creates a new React app?",
+      "options": [
+        "npm create react-app",
+        "npx create-react-app",
+        "npm install react-app",
+        "npx install-react-app"
+      ],
+      "correctOption": 1,
+      "points": 5
+    },
+    {
+      "id": 15,
+      "question": "What is the purpose of keys in React lists?",
+      "options": [
+        "For styling",
+        "For event handling",
+        "For identification and efficient re-rendering",
+        "For state management"
+      ],
+      "correctOption": 2,
+      "points": 15
+    },
+    {
+      "id": 16,
+      "question": "Which method is used to update state in class components?",
+      "options": [
+        "this.setState()",
+        "this.state = {}",
+        "this.updateState()",
+        "this.changeState()"
+      ],
+      "correctOption": 0,
+      "points": 15
+    },
+    {
+      "id": 17,
+      "question": "What is React Router used for?",
+      "options": [
+        "State management",
+        "API calls",
+        "Navigation and routing",
+        "Styling components"
+      ],
+      "correctOption": 2,
+      "points": 10
+    },
+    {
+      "id": 18,
+      "question": "Which hook is used to access context in functional components?",
+      "options": ["useState", "useEffect", "useContext", "useCallback"],
+      "correctOption": 2,
+      "points": 15
+    },
+    {
+      "id": 19,
+      "question": "What is the correct way to conditionally render in React?",
+      "options": [
+        "Using if-else statements in JSX",
+        "Using ternary operator or logical AND",
+        "Using switch statements in JSX",
+        "Using for loops"
+      ],
+      "correctOption": 1,
+      "points": 10
+    },
+    {
+      "id": 20,
+      "question": "What is Redux primarily used for?",
+      "options": [
+        "Component styling",
+        "State management",
+        "API routing",
+        "Database operations"
+      ],
+      "correctOption": 1,
+      "points": 15
+    }
+  ]
+}

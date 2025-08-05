@@ -1,0 +1,10 @@
+import Image from "../assets/react.svg";
+
+export default function Header() {
+  return (
+    <header className="App-header">
+      <img src={Image} className="App-logo" alt="logo" />
+      <h1>THE REACT QUIZ</h1>
+    </header>
+  );
+}
